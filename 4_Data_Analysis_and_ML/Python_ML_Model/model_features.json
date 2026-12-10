@@ -1,0 +1,41 @@
+{
+    "features": [
+        "Ambient_T",
+        "Cloth_T",
+        "Ambient_RH",
+        "Cloth_RH",
+        "e_ambient",
+        "e_cloth",
+        "VPD_difference",
+        "VPD_ambient",
+        "VPD_cloth",
+        "RH_difference",
+        "temperature_difference",
+        "elapsed_time_bucket_min",
+        "VPD_difference_rate",
+        "RH_difference_rate",
+        "Cloth_T_rate",
+        "Cloth_RH_rate",
+        "VPD_difference_rolling_mean",
+        "VPD_ambient_rolling_mean",
+        "VPD_cloth_rolling_mean",
+        "RH_difference_rolling_mean",
+        "temperature_difference_rolling_mean",
+        "dry_weight_g",
+        "initial_wet_weight_g",
+        "initial_water_content_g",
+        "initial_moisture_percent"
+    ],
+    "elapsed_time_bucket_minutes": 15,
+    "elapsed_time_sec_used_as_model_feature": false,
+    "elapsed_time_bucket_min_used_as_model_feature": true,
+    "target_uses_exact_elapsed_time": true,
+    "regression_model": {
+        "type": "RandomForestRegressor",
+        "n_estimators": 100,
+        "max_features": 0.3,
+        "max_depth": 5,
+        "min_samples_leaf": 6,
+        "min_samples_split": 12
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "loop": true,
+  "samples": [
+    { "label": "dry_baseline",          "hold_ms": 90000,  "rain_raw": 4095, "ta": 24.0, "rha": 42, "tc": 22.5, "rhc": 55, "lux": 350 },
+    { "label": "light_rain_onset_1",    "hold_ms": 15000,  "rain_raw": 3900, "ta": 23.8, "rha": 44, "tc": 22.3, "rhc": 58, "lux": 300 },
+    { "label": "light_rain_onset_2",    "hold_ms": 15000,  "rain_raw": 3700, "ta": 23.5, "rha": 47, "tc": 22.0, "rhc": 62, "lux": 260 },
+    { "label": "rain_steady",           "hold_ms": 60000,  "rain_raw": 1200, "ta": 20.0, "rha": 60, "tc": 19.0, "rhc": 78, "lux": 90  },
+    { "label": "rain_tapering",         "hold_ms": 30000,  "rain_raw": 2600, "ta": 20.5, "rha": 58, "tc": 19.5, "rhc": 74, "lux": 120 },
+    { "label": "rain_stopped",          "hold_ms": 30000,  "rain_raw": 3800, "ta": 21.0, "rha": 55, "tc": 20.0, "rhc": 68, "lux": 160 },
+    { "label": "post_rain_recovering",  "hold_ms": 300000, "rain_raw": 4000, "ta": 21.5, "rha": 50, "tc": 20.5, "rhc": 60, "lux": 200 },
+    { "label": "dry_final",             "hold_ms": 90000,  "rain_raw": 4095, "ta": 23.0, "rha": 40, "tc": 21.0, "rhc": 48, "lux": 320 }
+  ]
+}

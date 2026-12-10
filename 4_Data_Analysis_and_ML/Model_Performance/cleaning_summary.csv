@@ -1,0 +1,8 @@
+trial_id,original_rows,cleaned_rows,rows_removed_or_merged,completion_time_sec
+trial_01,554,550,4,9033.0
+trial_02,621,618,3,10014.0
+trial_03,799,628,171,9089.0
+trial_04,551,541,10,10226.0
+trial_05,1231,1231,0,7441.0
+trial_06,1241,1241,0,7501.0
+trial_07,765,760,5,12836.0
