@@ -83,7 +83,6 @@ The training script expects its data in a `drying_data` folder next to it, and w
 - Remaining time is labelled up to the end of each recording, and the stages are thirds of each trial; neither comes from a weighed dry cloth.
 - The prototype's servo, paper cover and FC-37 plate would not survive outdoor use.
 - The Open-Meteo request does not check the server's certificate.
-- `6_Visualisation_Blynk_App/Blynk_Vpins.xlsx` lists the ambient DHT22 on GPIO4; it has been on GPIO32 since 27 November.
 
 ## Use of AI
 
